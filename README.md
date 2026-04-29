@@ -28,5 +28,4 @@ API at http://localhost:8080 · Docs at http://localhost:8080/swagger-ui.html
 | POST | /api/auth/logout | Revoke refresh tokens |
 | GET | /api/auth/validate?token= | Validate JWT |
 
-## License
-MIT — Kenza Nabaghi
+
